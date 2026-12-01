@@ -7,5 +7,14 @@
     "kind": "nap",
     "updatedAt": "2026-12-01T08:47:48.030Z",
     "updatedBy": "Dad"
+  },
+  {
+    "id": "267f99c5-40b4-44d8-b51e-f33c0be5ad54",
+    "childId": "twin-b",
+    "start": "2026-12-01T07:15:42.073Z",
+    "end": "2026-12-01T08:51:45.949Z",
+    "kind": "nap",
+    "updatedAt": "2026-12-01T08:51:46.331Z",
+    "updatedBy": "Parent"
   }
 ]
