@@ -56,10 +56,10 @@
   {
     "id": "7563fba4-05ac-4d81-8843-f9bdf3aca53f",
     "childId": "twin-a",
-    "start": "2026-12-01T14:59:52.107Z",
+    "start": "2026-12-01T14:50:00.000Z",
     "end": null,
     "kind": "nap",
-    "updatedAt": "2026-12-01T14:59:52.370Z",
+    "updatedAt": "2026-12-01T15:00:01.828Z",
     "updatedBy": "Parent"
   },
   {
