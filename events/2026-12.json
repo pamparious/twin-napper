@@ -30,9 +30,9 @@
     "id": "ca8160a3-2687-44bb-b86e-7d477b7537ed",
     "childId": "twin-a",
     "start": "2026-12-01T09:42:33.574Z",
-    "end": null,
+    "end": "2026-12-01T10:23:34.580Z",
     "kind": "nap",
-    "updatedAt": "2026-12-01T09:42:34.273Z",
-    "updatedBy": "Dad"
+    "updatedAt": "2026-12-01T10:23:35.267Z",
+    "updatedBy": "Parent"
   }
 ]
