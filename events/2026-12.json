@@ -122,8 +122,9 @@
     "start": "2026-12-02T12:41:00.000Z",
     "end": "2026-12-02T12:47:00.000Z",
     "kind": "nap",
-    "updatedAt": "2026-12-02T14:45:20.117Z",
-    "updatedBy": "Parent"
+    "updatedAt": "2026-12-02T14:45:26.509Z",
+    "updatedBy": "Parent",
+    "deleted": true
   },
   {
     "id": "dc1d824c-3577-457c-826d-5dcc0ddb3b13",
