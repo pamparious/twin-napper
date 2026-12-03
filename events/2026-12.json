@@ -171,5 +171,15 @@
     "updatedAt": "2026-12-03T08:43:47.102Z",
     "updatedBy": "Parent",
     "deleted": true
+  },
+  {
+    "id": "93324f76-da78-4131-96da-934e4e8e6d06",
+    "childId": "twin-a",
+    "start": "2026-12-02T19:00:00.000Z",
+    "end": "2026-12-03T08:05:00.000Z",
+    "kind": "night",
+    "note": "",
+    "updatedAt": "2026-12-03T08:45:00.441Z",
+    "updatedBy": "Parent"
   }
 ]
