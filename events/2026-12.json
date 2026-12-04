@@ -299,5 +299,14 @@
     "kind": "nap",
     "updatedAt": "2026-12-04T12:28:53.309Z",
     "updatedBy": "Parent"
+  },
+  {
+    "id": "6580500b-2a09-49ef-b849-c84b20d20dd5",
+    "childId": "twin-b",
+    "start": "2026-12-04T13:03:38.661Z",
+    "end": null,
+    "kind": "nap",
+    "updatedAt": "2026-12-04T13:03:39.098Z",
+    "updatedBy": "Parent"
   }
 ]
