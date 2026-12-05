@@ -406,7 +406,8 @@
     "start": "2026-12-05T13:38:35.720Z",
     "end": null,
     "kind": "nap",
-    "updatedAt": "2026-12-05T13:38:36.436Z",
-    "updatedBy": "Dad"
+    "updatedAt": "2026-12-05T13:38:54.180Z",
+    "updatedBy": "Dad",
+    "deleted": true
   }
 ]
