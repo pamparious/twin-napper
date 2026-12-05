@@ -397,8 +397,9 @@
     "start": "2026-12-05T13:38:33.721Z",
     "end": null,
     "kind": "nap",
-    "updatedAt": "2026-12-05T13:38:33.916Z",
-    "updatedBy": "Dad"
+    "updatedAt": "2026-12-05T13:39:09.414Z",
+    "updatedBy": "Dad",
+    "deleted": true
   },
   {
     "id": "3cce2de9-7903-4cda-bcd3-1e1e43fae571",
