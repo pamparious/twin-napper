@@ -423,10 +423,10 @@
   {
     "id": "9f130ca1-2ead-4dba-8ea9-8a7b7a6c287c",
     "childId": "twin-b",
-    "start": "2026-12-06T09:32:53.622Z",
-    "end": null,
+    "start": "2026-12-05T19:00:00.000Z",
+    "end": "2026-12-06T08:30:00.000Z",
     "kind": "nap",
-    "updatedAt": "2026-12-06T09:32:54.363Z",
+    "updatedAt": "2026-12-06T09:34:36.448Z",
     "updatedBy": "Dad"
   }
 ]
