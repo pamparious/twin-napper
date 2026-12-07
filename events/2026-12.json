@@ -527,5 +527,23 @@
     "kind": "nap",
     "updatedAt": "2026-12-07T14:06:04.750Z",
     "updatedBy": "Parent"
+  },
+  {
+    "id": "b5161dab-82e9-4191-8067-a4e553e4d3a4",
+    "childId": "twin-b",
+    "start": "2026-12-07T15:32:39.478Z",
+    "end": null,
+    "kind": "nap",
+    "updatedAt": "2026-12-07T15:32:40.362Z",
+    "updatedBy": "Parent"
+  },
+  {
+    "id": "6f121e39-a0ca-47d6-8a0e-68146b8368db",
+    "childId": "twin-a",
+    "start": "2026-12-07T15:32:41.480Z",
+    "end": null,
+    "kind": "nap",
+    "updatedAt": "2026-12-07T15:32:42.271Z",
+    "updatedBy": "Parent"
   }
 ]
