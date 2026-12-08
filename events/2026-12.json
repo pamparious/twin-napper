@@ -631,19 +631,19 @@
   {
     "id": "4ac04ccd-9071-405a-abd0-ae18a8f0b1c3",
     "childId": "twin-a",
-    "start": "2026-12-08T19:21:37.949Z",
+    "start": "2026-12-08T18:40:00.000Z",
     "end": null,
     "kind": "night",
-    "updatedAt": "2026-12-08T19:21:38.288Z",
+    "updatedAt": "2026-12-08T19:22:03.279Z",
     "updatedBy": "Dad"
   },
   {
     "id": "f247ad5f-1c34-4d03-8d1a-96afdb01d404",
     "childId": "twin-b",
-    "start": "2026-12-08T19:21:37.949Z",
+    "start": "2026-12-08T18:39:00.000Z",
     "end": null,
     "kind": "night",
-    "updatedAt": "2026-12-08T19:21:38.293Z",
+    "updatedAt": "2026-12-08T19:21:47.928Z",
     "updatedBy": "Dad"
   }
 ]
