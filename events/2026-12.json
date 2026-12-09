@@ -416,8 +416,8 @@
     "childId": "twin-a",
     "start": "2026-12-05T19:00:00.000Z",
     "end": "2026-12-06T08:30:00.000Z",
-    "kind": "nap",
-    "updatedAt": "2026-12-06T09:34:05.989Z",
+    "kind": "night",
+    "updatedAt": "2026-12-08T19:23:47.911Z",
     "updatedBy": "Dad"
   },
   {
@@ -425,8 +425,8 @@
     "childId": "twin-b",
     "start": "2026-12-05T19:00:00.000Z",
     "end": "2026-12-06T08:30:00.000Z",
-    "kind": "nap",
-    "updatedAt": "2026-12-06T09:34:36.448Z",
+    "kind": "night",
+    "updatedAt": "2026-12-08T19:24:02.026Z",
     "updatedBy": "Dad"
   },
   {
@@ -699,5 +699,23 @@
     "kind": "nap",
     "updatedAt": "2026-12-09T15:44:13.369Z",
     "updatedBy": "Parent"
+  },
+  {
+    "id": "fccc5af3-d26b-4c6b-a82d-2fad486986fb",
+    "childId": "twin-a",
+    "start": "2026-12-09T21:16:21.430Z",
+    "end": null,
+    "kind": "night",
+    "updatedAt": "2026-12-09T21:16:22.023Z",
+    "updatedBy": "Dad"
+  },
+  {
+    "id": "dcf76065-5d48-4679-bf5b-f48c4a9d0876",
+    "childId": "twin-b",
+    "start": "2026-12-09T21:16:21.430Z",
+    "end": null,
+    "kind": "night",
+    "updatedAt": "2026-12-09T21:16:22.027Z",
+    "updatedBy": "Dad"
   }
 ]
