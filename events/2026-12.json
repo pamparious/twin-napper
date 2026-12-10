@@ -758,9 +758,9 @@
     "id": "92c80ef3-edc1-4b7d-ad7f-5b0298dbd0e0",
     "childId": "twin-b",
     "start": "2026-12-10T13:45:40.996Z",
-    "end": "2026-12-10T15:10:26.161Z",
+    "end": "2026-12-10T15:00:00.000Z",
     "kind": "nap",
-    "updatedAt": "2026-12-10T15:10:26.319Z",
+    "updatedAt": "2026-12-10T15:10:34.684Z",
     "updatedBy": "Parent"
   }
 ]
