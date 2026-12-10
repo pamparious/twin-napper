@@ -781,5 +781,14 @@
     "note": "",
     "updatedAt": "2026-12-10T18:34:56.537Z",
     "updatedBy": "Parent"
+  },
+  {
+    "id": "92ca3635-6bb3-4a59-9a0e-82c3466b0366",
+    "childId": "twin-a",
+    "start": "2026-12-10T18:39:52.047Z",
+    "end": null,
+    "kind": "night",
+    "updatedAt": "2026-12-10T18:39:52.158Z",
+    "updatedBy": "Parent"
   }
 ]
