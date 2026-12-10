@@ -713,9 +713,9 @@
     "id": "dcf76065-5d48-4679-bf5b-f48c4a9d0876",
     "childId": "twin-b",
     "start": "2026-12-09T21:16:21.430Z",
-    "end": null,
+    "end": "2026-12-10T08:00:00.000Z",
     "kind": "night",
-    "updatedAt": "2026-12-09T21:16:22.027Z",
-    "updatedBy": "Dad"
+    "updatedAt": "2026-12-10T08:11:35.226Z",
+    "updatedBy": "Parent"
   }
 ]
