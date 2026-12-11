@@ -779,8 +779,9 @@
     "end": "2026-12-10T16:55:00.000Z",
     "kind": "night",
     "note": "",
-    "updatedAt": "2026-12-11T21:42:21.782Z",
-    "updatedBy": "Dad"
+    "updatedAt": "2026-12-11T21:42:52.152Z",
+    "updatedBy": "Dad",
+    "deleted": true
   },
   {
     "id": "92ca3635-6bb3-4a59-9a0e-82c3466b0366",
