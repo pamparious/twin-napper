@@ -877,10 +877,10 @@
     "id": "24f5bc9f-7671-4a8a-8bf1-65de3a247536",
     "childId": "twin-b",
     "start": "2026-12-12T10:15:00.000Z",
-    "end": null,
+    "end": "2026-12-12T11:45:51.517Z",
     "kind": "nap",
-    "updatedAt": "2026-12-12T10:29:00.016Z",
-    "updatedBy": "Parent"
+    "updatedAt": "2026-12-12T11:45:52.125Z",
+    "updatedBy": "Dad"
   },
   {
     "id": "10b06fc4-6e89-4962-a485-fb92374e4de5",
