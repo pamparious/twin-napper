@@ -859,10 +859,10 @@
     "id": "b1883885-6e87-4e0c-80b5-6039d97a4608",
     "childId": "twin-a",
     "start": "2026-12-11T19:30:00.000Z",
-    "end": null,
+    "end": "2026-12-12T10:27:43.340Z",
     "kind": "night",
-    "updatedAt": "2026-12-11T21:39:44.189Z",
-    "updatedBy": "Dad"
+    "updatedAt": "2026-12-12T10:27:43.471Z",
+    "updatedBy": "Parent"
   },
   {
     "id": "a3b07b47-ed76-4d3b-afa8-bde33d99970a",
