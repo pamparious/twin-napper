@@ -931,18 +931,18 @@
     "id": "0debbf33-c905-46fb-be28-bb4f95e607fa",
     "childId": "twin-a",
     "start": "2026-12-12T19:13:02.458Z",
-    "end": null,
+    "end": "2026-12-13T08:53:38.591Z",
     "kind": "night",
-    "updatedAt": "2026-12-12T19:13:02.943Z",
+    "updatedAt": "2026-12-13T08:53:38.628Z",
     "updatedBy": "Dad"
   },
   {
     "id": "eedc4678-d790-404d-969e-afea21a4d753",
     "childId": "twin-b",
     "start": "2026-12-12T19:13:02.458Z",
-    "end": null,
+    "end": "2026-12-13T08:53:41.591Z",
     "kind": "night",
-    "updatedAt": "2026-12-12T19:13:02.954Z",
+    "updatedAt": "2026-12-13T08:53:42.390Z",
     "updatedBy": "Dad"
   }
 ]
