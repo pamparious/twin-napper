@@ -1001,5 +1001,14 @@
     "note": "",
     "updatedAt": "2026-12-13T19:56:12.345Z",
     "updatedBy": "Parent"
+  },
+  {
+    "id": "81be26df-6e2c-449b-9730-40f6de93d209",
+    "childId": "twin-a",
+    "start": "2026-12-13T19:56:20.006Z",
+    "end": null,
+    "kind": "night",
+    "updatedAt": "2026-12-13T19:56:20.482Z",
+    "updatedBy": "Parent"
   }
 ]
