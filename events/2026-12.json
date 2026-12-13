@@ -940,9 +940,9 @@
     "id": "eedc4678-d790-404d-969e-afea21a4d753",
     "childId": "twin-b",
     "start": "2026-12-12T19:13:02.458Z",
-    "end": "2026-12-13T08:53:41.591Z",
+    "end": "2026-12-13T08:30:00.000Z",
     "kind": "night",
-    "updatedAt": "2026-12-13T08:53:42.390Z",
-    "updatedBy": "Dad"
+    "updatedAt": "2026-12-13T09:29:34.980Z",
+    "updatedBy": "Parent"
   }
 ]
