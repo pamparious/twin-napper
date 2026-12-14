@@ -1112,5 +1112,14 @@
     "kind": "night",
     "updatedAt": "2026-12-14T18:53:07.879Z",
     "updatedBy": "Parent"
+  },
+  {
+    "id": "19e3e4cf-acef-4c3a-b022-c7a1a8709d63",
+    "childId": "twin-a",
+    "start": "2026-12-14T19:06:40.440Z",
+    "end": null,
+    "kind": "night",
+    "updatedAt": "2026-12-14T19:06:41.288Z",
+    "updatedBy": "Parent"
   }
 ]
