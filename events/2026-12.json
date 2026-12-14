@@ -1090,9 +1090,9 @@
     "id": "898ea7df-786a-45a3-87df-32124fede033",
     "childId": "twin-a",
     "start": "2026-12-14T14:37:07.876Z",
-    "end": null,
+    "end": "2026-12-14T15:00:00.000Z",
     "kind": "nap",
-    "updatedAt": "2026-12-14T14:37:08.021Z",
+    "updatedAt": "2026-12-14T15:53:10.639Z",
     "updatedBy": "Parent"
   }
 ]
