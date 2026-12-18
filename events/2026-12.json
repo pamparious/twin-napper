@@ -1415,8 +1415,8 @@
     "childId": "twin-a",
     "start": "2026-12-18T17:23:04.902Z",
     "end": null,
-    "kind": "nap",
-    "updatedAt": "2026-12-18T17:23:05.835Z",
+    "kind": "night",
+    "updatedAt": "2026-12-18T17:23:13.039Z",
     "updatedBy": "Dad"
   },
   {
