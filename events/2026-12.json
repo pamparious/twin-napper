@@ -1405,9 +1405,27 @@
     "id": "1946a94c-7fd5-42e7-9f06-08220abe149f",
     "childId": "twin-a",
     "start": "2026-12-18T16:50:00.000Z",
-    "end": "2026-12-18T17:22:53.903Z",
+    "end": "2026-12-18T17:05:00.000Z",
     "kind": "nap",
-    "updatedAt": "2026-12-18T17:22:54.724Z",
+    "updatedAt": "2026-12-18T17:23:04.804Z",
+    "updatedBy": "Dad"
+  },
+  {
+    "id": "6444f03d-5b71-4e3b-bfbb-4534304d21fb",
+    "childId": "twin-a",
+    "start": "2026-12-18T17:23:04.902Z",
+    "end": null,
+    "kind": "nap",
+    "updatedAt": "2026-12-18T17:23:05.835Z",
+    "updatedBy": "Dad"
+  },
+  {
+    "id": "0ebc5c5e-8966-428e-9969-c76f61ba79ea",
+    "childId": "twin-b",
+    "start": "2026-12-18T17:23:04.902Z",
+    "end": null,
+    "kind": "nap",
+    "updatedAt": "2026-12-18T17:23:05.842Z",
     "updatedBy": "Dad"
   }
 ]
