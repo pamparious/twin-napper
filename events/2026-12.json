@@ -1414,18 +1414,18 @@
     "id": "6444f03d-5b71-4e3b-bfbb-4534304d21fb",
     "childId": "twin-a",
     "start": "2026-12-18T17:23:04.902Z",
-    "end": null,
+    "end": "2026-12-19T08:26:29.507Z",
     "kind": "night",
-    "updatedAt": "2026-12-18T17:23:13.039Z",
+    "updatedAt": "2026-12-19T08:26:29.933Z",
     "updatedBy": "Dad"
   },
   {
     "id": "0ebc5c5e-8966-428e-9969-c76f61ba79ea",
     "childId": "twin-b",
     "start": "2026-12-18T17:23:04.902Z",
-    "end": null,
+    "end": "2026-12-19T08:26:29.507Z",
     "kind": "night",
-    "updatedAt": "2026-12-18T17:23:26.198Z",
+    "updatedAt": "2026-12-19T08:26:29.939Z",
     "updatedBy": "Dad"
   }
 ]
