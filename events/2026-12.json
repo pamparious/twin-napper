@@ -1603,18 +1603,18 @@
     "id": "31b9b005-1534-4211-b9ee-4addf2d27245",
     "childId": "twin-a",
     "start": "2026-12-21T13:53:19.590Z",
-    "end": null,
+    "end": "2026-12-21T14:30:06.667Z",
     "kind": "nap",
-    "updatedAt": "2026-12-21T13:53:20.412Z",
+    "updatedAt": "2026-12-21T14:30:07.448Z",
     "updatedBy": "Parent"
   },
   {
     "id": "48af14de-954b-4eaf-bce2-aae5aa162f74",
     "childId": "twin-b",
     "start": "2026-12-21T13:55:33.270Z",
-    "end": null,
+    "end": "2026-12-21T14:30:06.667Z",
     "kind": "nap",
-    "updatedAt": "2026-12-21T13:55:33.374Z",
+    "updatedAt": "2026-12-21T14:30:07.454Z",
     "updatedBy": "Parent"
   }
 ]
