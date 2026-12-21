@@ -1562,5 +1562,23 @@
     "kind": "night",
     "updatedAt": "2026-12-21T07:34:47.764Z",
     "updatedBy": "Dad"
+  },
+  {
+    "id": "cc545075-9b21-4b9b-bd79-4c957e87abc4",
+    "childId": "twin-a",
+    "start": "2026-12-21T09:08:45.790Z",
+    "end": null,
+    "kind": "nap",
+    "updatedAt": "2026-12-21T09:08:46.051Z",
+    "updatedBy": "Parent"
+  },
+  {
+    "id": "50ca0055-f609-4707-9667-1704ff2b7be0",
+    "childId": "twin-b",
+    "start": "2026-12-21T09:08:45.790Z",
+    "end": null,
+    "kind": "nap",
+    "updatedAt": "2026-12-21T09:08:46.057Z",
+    "updatedBy": "Parent"
   }
 ]
