@@ -1662,5 +1662,14 @@
     "updatedAt": "2026-12-22T09:05:33.353Z",
     "updatedBy": "Parent",
     "deleted": true
+  },
+  {
+    "id": "7571b8fc-174c-48ca-a135-2175260a3064",
+    "childId": "twin-a",
+    "start": "2026-12-22T09:57:51.887Z",
+    "end": null,
+    "kind": "nap",
+    "updatedAt": "2026-12-22T09:57:52.192Z",
+    "updatedBy": "Parent"
   }
 ]
