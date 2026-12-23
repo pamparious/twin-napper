@@ -1801,10 +1801,10 @@
   {
     "id": "729d855b-a3b2-4bf4-8f45-0598b6c4329d",
     "childId": "twin-b",
-    "start": "2026-12-23T19:34:04.225Z",
+    "start": "2026-12-23T18:50:00.000Z",
     "end": null,
     "kind": "night",
-    "updatedAt": "2026-12-23T19:34:04.455Z",
+    "updatedAt": "2026-12-23T19:34:26.788Z",
     "updatedBy": "Dad"
   }
 ]
