@@ -1865,10 +1865,10 @@
   {
     "id": "e7a590d0-c57c-4bd9-8e42-5ec3af046b74",
     "childId": "twin-b",
-    "start": "2026-12-24T19:54:00.227Z",
+    "start": "2026-12-24T19:20:00.000Z",
     "end": null,
     "kind": "night",
-    "updatedAt": "2026-12-24T19:54:00.870Z",
+    "updatedAt": "2026-12-24T19:54:19.253Z",
     "updatedBy": "Dad"
   }
 ]
