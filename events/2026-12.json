@@ -1811,18 +1811,18 @@
     "id": "0aafcc13-a258-4bb4-9f7b-502d4e6a99e7",
     "childId": "twin-b",
     "start": "2026-12-24T10:35:00.960Z",
-    "end": null,
+    "end": "2026-12-24T11:06:12.995Z",
     "kind": "nap",
-    "updatedAt": "2026-12-24T10:35:01.885Z",
+    "updatedAt": "2026-12-24T11:06:13.847Z",
     "updatedBy": "Parent"
   },
   {
     "id": "86476449-3690-4465-a8b3-f0a73009af73",
     "childId": "twin-a",
     "start": "2026-12-24T10:38:08.924Z",
-    "end": null,
+    "end": "2026-12-24T11:06:10.994Z",
     "kind": "nap",
-    "updatedAt": "2026-12-24T10:38:09.069Z",
+    "updatedAt": "2026-12-24T11:06:11.048Z",
     "updatedBy": "Parent"
   }
 ]
