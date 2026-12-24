@@ -1839,9 +1839,9 @@
     "id": "f5bc11cc-5c7a-4c9d-9ade-d388c774a0df",
     "childId": "twin-a",
     "start": "2026-12-24T12:50:00.000Z",
-    "end": null,
+    "end": "2026-12-24T13:31:02.076Z",
     "kind": "nap",
-    "updatedAt": "2026-12-24T13:12:00.750Z",
+    "updatedAt": "2026-12-24T13:31:03.000Z",
     "updatedBy": "Dad"
   }
 ]
