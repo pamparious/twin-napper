@@ -1806,5 +1806,14 @@
     "kind": "night",
     "updatedAt": "2026-12-24T08:42:39.726Z",
     "updatedBy": "Dad"
+  },
+  {
+    "id": "0aafcc13-a258-4bb4-9f7b-502d4e6a99e7",
+    "childId": "twin-b",
+    "start": "2026-12-24T10:35:00.960Z",
+    "end": null,
+    "kind": "nap",
+    "updatedAt": "2026-12-24T10:35:01.885Z",
+    "updatedBy": "Parent"
   }
 ]
