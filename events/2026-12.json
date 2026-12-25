@@ -1857,10 +1857,10 @@
     "id": "ef40cec7-66cd-453c-8366-95229efac9a6",
     "childId": "twin-a",
     "start": "2026-12-24T19:10:00.000Z",
-    "end": null,
+    "end": "2026-12-25T09:13:40.467Z",
     "kind": "night",
-    "updatedAt": "2026-12-24T19:25:21.275Z",
-    "updatedBy": "Dad"
+    "updatedAt": "2026-12-25T09:13:41.154Z",
+    "updatedBy": "Parent"
   },
   {
     "id": "e7a590d0-c57c-4bd9-8e42-5ec3af046b74",
