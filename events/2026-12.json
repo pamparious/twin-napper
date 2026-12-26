@@ -1957,18 +1957,18 @@
     "id": "3622d8fe-078b-4a2c-a12e-83cebad7e71f",
     "childId": "twin-a",
     "start": "2026-12-26T11:45:54.828Z",
-    "end": null,
+    "end": "2026-12-26T12:14:54.686Z",
     "kind": "nap",
-    "updatedAt": "2026-12-26T11:45:55.034Z",
-    "updatedBy": "Dad"
+    "updatedAt": "2026-12-26T12:14:55.254Z",
+    "updatedBy": "Parent"
   },
   {
     "id": "efdc93b9-daf9-4a46-938e-6321dfc3a9ee",
     "childId": "twin-b",
     "start": "2026-12-26T11:45:54.828Z",
-    "end": null,
+    "end": "2026-12-26T12:14:54.686Z",
     "kind": "nap",
-    "updatedAt": "2026-12-26T11:45:55.040Z",
-    "updatedBy": "Dad"
+    "updatedAt": "2026-12-26T12:14:55.262Z",
+    "updatedBy": "Parent"
   }
 ]
