@@ -1970,5 +1970,14 @@
     "kind": "nap",
     "updatedAt": "2026-12-26T12:15:13.901Z",
     "updatedBy": "Parent"
+  },
+  {
+    "id": "06093684-b0f6-42d2-9aa0-de9312e99f30",
+    "childId": "twin-a",
+    "start": "2026-12-26T16:39:34.049Z",
+    "end": null,
+    "kind": "nap",
+    "updatedAt": "2026-12-26T16:39:34.694Z",
+    "updatedBy": "Parent"
   }
 ]
