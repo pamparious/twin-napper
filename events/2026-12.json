@@ -1949,7 +1949,8 @@
     "start": "2026-12-26T10:50:49.343Z",
     "end": null,
     "kind": "nap",
-    "updatedAt": "2026-12-26T10:50:50.260Z",
-    "updatedBy": "Dad"
+    "updatedAt": "2026-12-26T11:02:03.449Z",
+    "updatedBy": "Dad",
+    "deleted": true
   }
 ]
