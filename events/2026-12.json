@@ -1992,10 +1992,10 @@
   {
     "id": "f2714068-ef3f-4889-bb3b-87c88a00ad1b",
     "childId": "twin-a",
-    "start": "2026-12-26T19:41:03.162Z",
+    "start": "2026-12-26T19:00:00.000Z",
     "end": null,
     "kind": "night",
-    "updatedAt": "2026-12-26T19:41:03.682Z",
+    "updatedAt": "2026-12-26T19:41:15.961Z",
     "updatedBy": "Dad"
   }
 ]
