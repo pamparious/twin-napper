@@ -1995,8 +1995,9 @@
     "start": "2026-12-26T19:00:00.000Z",
     "end": "2026-12-27T08:52:56.099Z",
     "kind": "night",
-    "updatedAt": "2026-12-27T08:52:56.487Z",
-    "updatedBy": "Dad"
+    "updatedAt": "2026-12-27T08:53:09.059Z",
+    "updatedBy": "Dad",
+    "deleted": false
   },
   {
     "id": "37d40883-433a-4c1c-b48c-fb1badd6425b",
