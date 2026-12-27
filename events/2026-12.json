@@ -2007,5 +2007,23 @@
     "kind": "night",
     "updatedAt": "2026-12-27T08:52:56.499Z",
     "updatedBy": "Dad"
+  },
+  {
+    "id": "5dc2bbc0-0a6a-4006-863f-91fe1aac38c1",
+    "childId": "twin-a",
+    "start": "2026-12-27T10:51:01.075Z",
+    "end": null,
+    "kind": "nap",
+    "updatedAt": "2026-12-27T10:51:01.422Z",
+    "updatedBy": "Dad"
+  },
+  {
+    "id": "8ff97fa3-17e6-4c67-9448-61422d508df5",
+    "childId": "twin-b",
+    "start": "2026-12-27T10:51:01.075Z",
+    "end": null,
+    "kind": "nap",
+    "updatedAt": "2026-12-27T10:51:01.430Z",
+    "updatedBy": "Dad"
   }
 ]
