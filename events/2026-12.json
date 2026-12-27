@@ -1993,18 +1993,18 @@
     "id": "f2714068-ef3f-4889-bb3b-87c88a00ad1b",
     "childId": "twin-a",
     "start": "2026-12-26T19:00:00.000Z",
-    "end": null,
+    "end": "2026-12-27T08:52:56.099Z",
     "kind": "night",
-    "updatedAt": "2026-12-26T19:41:15.961Z",
+    "updatedAt": "2026-12-27T08:52:56.487Z",
     "updatedBy": "Dad"
   },
   {
     "id": "37d40883-433a-4c1c-b48c-fb1badd6425b",
     "childId": "twin-b",
     "start": "2026-12-26T19:44:52.353Z",
-    "end": null,
+    "end": "2026-12-27T08:52:56.099Z",
     "kind": "night",
-    "updatedAt": "2026-12-26T19:44:53.279Z",
+    "updatedAt": "2026-12-27T08:52:56.499Z",
     "updatedBy": "Dad"
   }
 ]
