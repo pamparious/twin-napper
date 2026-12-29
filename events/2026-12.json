@@ -2120,10 +2120,10 @@
     "id": "5574c865-4c56-4c5f-8b75-b1354c444a60",
     "childId": "twin-a",
     "start": "2026-12-28T19:20:43.180Z",
-    "end": null,
+    "end": "2026-12-29T10:29:53.911Z",
     "kind": "night",
-    "updatedAt": "2026-12-28T19:20:43.267Z",
-    "updatedBy": "Dad"
+    "updatedAt": "2026-12-29T10:29:54.647Z",
+    "updatedBy": "Parent"
   },
   {
     "id": "40756a56-d62a-4b25-ac4d-3fa3a7820241",
