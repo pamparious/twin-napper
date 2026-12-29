@@ -2138,18 +2138,18 @@
     "id": "352e1a34-6ce2-4ab6-a21e-c3733c20863c",
     "childId": "twin-a",
     "start": "2026-12-29T11:50:54.936Z",
-    "end": null,
+    "end": "2026-12-29T19:21:26.795Z",
     "kind": "nap",
-    "updatedAt": "2026-12-29T11:50:55.865Z",
+    "updatedAt": "2026-12-29T19:21:27.233Z",
     "updatedBy": "Dad"
   },
   {
     "id": "07f18f4c-1fcb-4b5f-a908-b73a708f5231",
     "childId": "twin-b",
     "start": "2026-12-29T11:50:54.936Z",
-    "end": null,
+    "end": "2026-12-29T19:21:26.795Z",
     "kind": "nap",
-    "updatedAt": "2026-12-29T11:50:55.871Z",
+    "updatedAt": "2026-12-29T19:21:27.240Z",
     "updatedBy": "Dad"
   }
 ]
