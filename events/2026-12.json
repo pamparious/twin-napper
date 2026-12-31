@@ -2218,10 +2218,19 @@
   {
     "id": "b7a63b99-4b2e-428a-a8a8-1ca92a3f1717",
     "childId": "twin-b",
-    "start": "2026-12-30T21:00:48.761Z",
+    "start": "2026-12-30T18:40:00.000Z",
     "end": null,
     "kind": "night",
-    "updatedAt": "2026-12-30T21:00:49.469Z",
+    "updatedAt": "2026-12-30T21:01:01.436Z",
+    "updatedBy": "Dad"
+  },
+  {
+    "id": "89e8107c-7429-4f7b-b959-24491cd1641a",
+    "childId": "twin-a",
+    "start": "2026-12-31T11:00:03.586Z",
+    "end": null,
+    "kind": "nap",
+    "updatedAt": "2026-12-31T11:00:04.295Z",
     "updatedBy": "Dad"
   }
 ]
