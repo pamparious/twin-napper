@@ -2232,5 +2232,15 @@
     "kind": "nap",
     "updatedAt": "2026-12-31T11:29:40.674Z",
     "updatedBy": "Dad"
+  },
+  {
+    "id": "70cad7e7-5a50-409d-9f8e-46ae50c510a9",
+    "childId": "twin-b",
+    "start": "2026-12-31T11:55:13.003Z",
+    "end": null,
+    "kind": "nap",
+    "updatedAt": "2026-12-31T11:55:14.997Z",
+    "updatedBy": "Dad",
+    "deleted": true
   }
 ]
