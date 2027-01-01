@@ -21,9 +21,9 @@
     "id": "dab6848a-b6fc-41cf-9891-e77be4bc665e",
     "childId": "twin-a",
     "start": "2027-01-01T11:07:31.642Z",
-    "end": null,
+    "end": "2027-01-01T11:30:24.873Z",
     "kind": "nap",
-    "updatedAt": "2027-01-01T11:07:32.642Z",
+    "updatedAt": "2027-01-01T11:30:24.905Z",
     "updatedBy": "Parent"
   }
 ]
