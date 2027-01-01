@@ -3,9 +3,9 @@
     "id": "deb99f48-5d1a-4258-912e-d7a6761e288e",
     "childId": "twin-a",
     "start": "2027-01-01T08:05:00.000Z",
-    "end": null,
+    "end": "2027-01-01T10:47:06.040Z",
     "kind": "nap",
-    "updatedAt": "2027-01-01T08:28:52.230Z",
+    "updatedAt": "2027-01-01T10:47:07.023Z",
     "updatedBy": "Parent"
   }
 ]
