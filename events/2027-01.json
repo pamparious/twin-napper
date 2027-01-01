@@ -2,10 +2,10 @@
   {
     "id": "deb99f48-5d1a-4258-912e-d7a6761e288e",
     "childId": "twin-a",
-    "start": "2027-01-01T08:28:40.749Z",
+    "start": "2027-01-01T08:05:00.000Z",
     "end": null,
     "kind": "nap",
-    "updatedAt": "2027-01-01T08:28:41.469Z",
+    "updatedAt": "2027-01-01T08:28:52.230Z",
     "updatedBy": "Parent"
   }
 ]
