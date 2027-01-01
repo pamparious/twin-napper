@@ -65,10 +65,10 @@
   {
     "id": "8165aae5-b525-4b68-b4f1-ebc00cb5b5ff",
     "childId": "twin-a",
-    "start": "2027-01-01T18:25:56.921Z",
+    "start": "2027-01-01T18:00:00.000Z",
     "end": null,
     "kind": "night",
-    "updatedAt": "2027-01-01T18:25:57.556Z",
+    "updatedAt": "2027-01-01T18:26:13.963Z",
     "updatedBy": "Parent"
   }
 ]
