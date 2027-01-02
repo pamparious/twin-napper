@@ -57,18 +57,18 @@
     "id": "2138d8e4-9f44-479c-bca3-874361a31f9c",
     "childId": "twin-b",
     "start": "2027-01-01T18:25:26.802Z",
-    "end": null,
+    "end": "2027-01-02T11:22:41.478Z",
     "kind": "night",
-    "updatedAt": "2027-01-01T18:25:26.974Z",
-    "updatedBy": "Parent"
+    "updatedAt": "2027-01-02T11:22:41.760Z",
+    "updatedBy": "Dad"
   },
   {
     "id": "8165aae5-b525-4b68-b4f1-ebc00cb5b5ff",
     "childId": "twin-a",
     "start": "2027-01-01T18:00:00.000Z",
-    "end": null,
+    "end": "2027-01-02T11:22:41.478Z",
     "kind": "night",
-    "updatedAt": "2027-01-01T18:26:13.963Z",
-    "updatedBy": "Parent"
+    "updatedAt": "2027-01-02T11:22:41.751Z",
+    "updatedBy": "Dad"
   }
 ]
